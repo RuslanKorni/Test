@@ -43,3 +43,18 @@
  * Логическое НЕ (оператор !)
  * Делает инверсию правда > лож и лож > правда
  */
+
+// let cost;
+// const subName = 'free';
+// const subscription = subName;
+
+// if (subscription === 'free') {
+//   cost = 0;
+// } else if (subscription === 'pro') {
+//   cost = 100;
+// } else if (subscription === 'premium') {
+//   cost = 1000;
+// } else {
+//   console.log('Invalid subscription type!');
+// }
+// console.log(cost);

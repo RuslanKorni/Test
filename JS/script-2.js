@@ -15,20 +15,20 @@
  */
 
 // 1. сделать вары
-const minSalary = 500;
-const maxSalary = 5000;
-const employees = 4;
-let totalSalary = 0;
-// 2. перебрать работников в цикле
-for (let i = 1; i <= employees; i += 1) {
-  const salary = Math.floor(
-    Math.random() * (maxSalary - minSalary + 1) + minSalary
-  );
-  console.log(`ЗП работника ${i} - ${salary}`);
-  totalSalary += salary;
-}
+// const minSalary = 500;
+// const maxSalary = 5000;
+// const employees = 12;
+// let totalSalary = 0;
+// // 2. перебрать работников в цикле
+// for (let i = 1; i <= employees; i += 1) {
+//   const salary = Math.round(
+//     Math.random() * (maxSalary - minSalary) + minSalary
+//   );
+//   console.log(`ЗП работника ${i} - ${salary}`);
+//   totalSalary += salary;
+// }
 
-console.log(`Общая сумма зарплат: ${totalSalary}`);
+// console.log(`Общая сумма зарплат: ${totalSalary}`);
 
 // 3. сгнерить случайную зп
 // 4. прибавить к тоталу
